@@ -129,12 +129,10 @@ if (isValid)
     }
     else
     {
-        returnRate =
-            (returnedProducts / grossSales) * 100;
+        returnRate = (returnedProducts / grossSales) * 100;
     }
 
 
-    
 
     decimal commissionDeduction;
 
