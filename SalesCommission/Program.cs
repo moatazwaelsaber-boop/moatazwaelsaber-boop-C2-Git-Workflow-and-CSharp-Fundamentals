@@ -47,13 +47,12 @@ if (isValid)
     decimal netSales = grossSales - returnedProducts;
 
 
-    
-
-    decimal targetAchievement =
-        (netSales / monthlyTarget) * 100;
 
 
-    
+    decimal targetAchievement = (netSales / monthlyTarget) * 100;
+
+
+
 
     decimal commissionRate;
 
