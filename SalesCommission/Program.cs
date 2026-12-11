@@ -14,34 +14,28 @@ decimal monthlyTarget = 120000m;
 
 
 
+
+
+// VALIDATION 
+
 bool isValid = true;
 string errorMessage = "";
 
-if (basicSalary < 0)
+//  CALCULATIONS 
+
+if (isValid)
 {
-    isValid = false;
-    errorMessage = "Error: Basic salary cannot be negative.";
+    decimal netSales = grossSales - returnedProducts;
+
+    Console.WriteLine(employeeName);
+    Console.WriteLine(netSales);
 }
-else if (grossSales < 0)
+else
 {
-    isValid = false;
-    errorMessage = "Error: Gross sales cannot be negative.";
+    // Print error message
 }
-else if (returnedProducts < 0)
-{
-    isValid = false;
-    errorMessage = "Error: Returned products value cannot be negative.";
-}
-else if (returnedProducts > grossSales)
-{
-    isValid = false;
-    errorMessage = "Error: Returned products value cannot exceed gross sales.";
-}
-else if (monthlyTarget <= 0)
-{
-    isValid = false;
-    errorMessage = "Error: Monthly target must be greater than zero.";
-}
+
+// ========== REPORT ==========
 
 
 
