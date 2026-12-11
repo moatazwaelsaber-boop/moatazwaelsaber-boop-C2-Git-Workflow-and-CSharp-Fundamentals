@@ -72,6 +72,12 @@ Console.WriteLine("SALES REPORT");
 Console.WriteLine($"Employee Name: {employeeName}");
 Console.WriteLine($"Basic Salary: {basicSalary:N2} EGP");
 
+Console.WriteLine($"Gross Sales         : {grossSales:N2} EGP");
+Console.WriteLine($"Returned Products   : {returnedProducts:N2} EGP");
+Console.WriteLine($"Net Sales           : {netSales:N2} EGP");
+Console.WriteLine($"Monthly Target      : {monthlyTarget:N2} EGP");
+Console.WriteLine($"Target Achievement  : {targetAchievement:N2}%");
+
 
 
 
