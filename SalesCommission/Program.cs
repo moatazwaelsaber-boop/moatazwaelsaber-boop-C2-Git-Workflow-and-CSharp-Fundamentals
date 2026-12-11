@@ -73,11 +73,10 @@ if (isValid)
         commissionRate = 0.08m;
     }
 
-    decimal originalCommission =
-        netSales * commissionRate;
+    decimal originalCommission = netSales * commissionRate;
 
 
-    
+
 
     decimal returnRate;
 
