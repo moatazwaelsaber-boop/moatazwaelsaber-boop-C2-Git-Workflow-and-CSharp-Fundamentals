@@ -61,7 +61,16 @@ else if (monthlyTarget <= 0)
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
 
+decimal performanceBonus;
 
+if (targetAchievement >= 150 && returnRate <= 5)
+{
+    performanceBonus = 2000m;
+}
+else
+{
+    performanceBonus = 0m;
+}
 
 
 
@@ -78,8 +87,7 @@ Console.WriteLine($"Net Sales           : {netSales:N2} EGP");
 Console.WriteLine($"Monthly Target      : {monthlyTarget:N2} EGP");
 Console.WriteLine($"Target Achievement  : {targetAchievement:N2}%");
 
-
-
+Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
 
 
 
@@ -150,10 +158,10 @@ if (isValid)
         commissionDeduction = 0m;
     }
 
-    decimal finalCommission =
-        originalCommission - commissionDeduction;
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
 
+    Console.WriteLine($"Final Compensation : {finalCompensation:N2} EGP");
 
     decimal performanceBonus;
 
