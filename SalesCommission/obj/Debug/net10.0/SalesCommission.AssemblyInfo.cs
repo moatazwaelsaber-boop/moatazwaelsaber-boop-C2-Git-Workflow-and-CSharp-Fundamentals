@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SalesCommission")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c4e0d3de31c9ac8613cf9f4722df9656b39412c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b22a0ef22c74995a73be6d734867c21a8604831")]
 [assembly: System.Reflection.AssemblyProductAttribute("SalesCommission")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SalesCommission")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

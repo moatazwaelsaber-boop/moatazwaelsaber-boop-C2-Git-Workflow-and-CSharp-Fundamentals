@@ -1,0 +1,17 @@
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.exe
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.deps.json
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.runtimeconfig.json
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.runtimeconfig.dev.json
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.dll
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\bin\Debug\net10.0\SalesCommission.pdb
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.AssemblyInfoInputs.cache
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.AssemblyInfo.cs
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.csproj.CoreCompileInputs.cache
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.sourcelink.json
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.dll
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\refint\SalesCommission.dll
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.pdb
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCommission.genruntimeconfig.cache
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\ref\SalesCommission.dll
+C:\Users\moata\moatazwaelsaber-boop-C2-Git-Workflow-and-CSharp-Fundamentals\SalesCommission\obj\Debug\net10.0\SalesCom.C78C9EBF.Up2Date
