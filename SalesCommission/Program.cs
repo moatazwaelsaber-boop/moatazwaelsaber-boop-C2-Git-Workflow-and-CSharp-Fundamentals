@@ -126,10 +126,14 @@ if (isValid)
 
     decimal commissionDeduction;
 
+    decimal returnRate =
+        (returnedProducts / grossSales) * 100;
+
+    decimal commissionDeduction;
+
     if (returnRate > 10)
     {
-        commissionDeduction =
-            originalCommission * 0.50m;
+        commissionDeduction = originalCommission * 0.50m;
     }
     else
     {
@@ -140,7 +144,6 @@ if (isValid)
         originalCommission - commissionDeduction;
 
 
-    
 
     decimal performanceBonus;
 
