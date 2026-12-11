@@ -232,6 +232,7 @@ if (isValid)
 
     Console.WriteLine($"Final Compensation            : {finalCompensation:N2} EGP");
     Console.WriteLine($"Performance Status             : {performanceStatus}");
+    Console.WriteLine("SALES COMMISSION REPORT");
 
     Console.WriteLine(" ");
 }
