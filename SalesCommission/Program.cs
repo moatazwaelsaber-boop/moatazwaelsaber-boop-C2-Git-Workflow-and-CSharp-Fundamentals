@@ -89,7 +89,7 @@ Console.WriteLine($"Target Achievement  : {targetAchievement:N2}%");
 
 Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
 
-Console.WriteLine("MONTHLY COMPENSATION REPORT");
+Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
 
 if (isValid)
 {
@@ -232,6 +232,7 @@ if (isValid)
 
     Console.WriteLine($"Final Compensation            : {finalCompensation:N2} EGP");
     Console.WriteLine($"Performance Status             : {performanceStatus}");
+    Console.WriteLine("SALES COMMISSION REPORT");
 
     Console.WriteLine(" ");
 }
