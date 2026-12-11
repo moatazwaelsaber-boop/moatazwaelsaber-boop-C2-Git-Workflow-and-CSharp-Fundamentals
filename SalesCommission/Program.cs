@@ -72,6 +72,25 @@ else
     performanceBonus = 0m;
 }
 
+string performanceStatus;
+
+if (targetAchievement >= 150)
+{
+    performanceStatus = "Outstanding";
+}
+else if (targetAchievement >= 100)
+{
+    performanceStatus = "Target Achieved";
+}
+else if (targetAchievement >= 50)
+{
+    performanceStatus = "Below Target";
+}
+else
+{
+    performanceStatus = "Needs Improvement";
+}
+
 
 
 
@@ -90,6 +109,7 @@ Console.WriteLine($"Target Achievement  : {targetAchievement:N2}%");
 Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
 
 Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
+Console.WriteLine($"Performance Status : {performanceStatus}");
 
 if (isValid)
 {
