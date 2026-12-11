@@ -67,6 +67,10 @@ else if (monthlyTarget <= 0)
 
 
 // ========== REPORT ==========
+Console.WriteLine("SALES REPORT");
+
+Console.WriteLine($"Employee Name: {employeeName}");
+Console.WriteLine($"Basic Salary: {basicSalary:N2} EGP");
 
 
 
